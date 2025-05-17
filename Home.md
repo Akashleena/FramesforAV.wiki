@@ -1,4 +1,4 @@
-## **Daily Logs for Frames_AV**
+## **Weekly Logs for Frames_AV**
 
 ## 📅 04.11.2025
 Discussed Master's capstone project proposal with prof 
